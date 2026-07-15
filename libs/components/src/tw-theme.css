@@ -451,10 +451,6 @@
   /**========================================
    * SIDENAV CUSTOM COLORS (Light mode)
    * ======================================== */
-  --color-sidenav-background: var(--color-brand-800);
-  --color-sidenav-text: var(--color-white);
-  --color-sidenav-active-item: var(--color-brand-900);
-  --color-sidenav-item-hover: var(--color-brand-900);
 
   /* Global — shared by both variants */
   --color-nav-border: rgba(var(--color-white-rgb), 0.25);
@@ -475,9 +471,11 @@
   /* Original variant tokens — retained for the default side-nav (see [data-nav-version="default"]) */
   --color-nav-fg-primary: var(--color-white);
   --color-nav-fg-secondary: var(--color-gray-900);
-  --color-nav-bg-primary: #212529;
+
+  /* Sidenav Background */
+  --color-nav-bg-primary: var(--color-brand-800);
   --color-nav-bg-secondary: var(--color-gray-100);
-  --color-nav-bg-primary-strong: #101215;
+  --color-nav-bg-primary-strong: var(--color-brand-900);
   --color-nav-bg-secondary-strong: var(--color-gray-300);
   --color-nav-bg-primary-hover: rgba(var(--color-black-rgb), 0.2);
   --color-nav-bg-secondary-hover: rgba(var(--color-brand-950-rgb), 0.1);
